@@ -1,0 +1,7 @@
+# Allow only the files reviewed for the public code sample.
+*
+!/.gitignore
+!/README.md
+!/reproduce.R
+!/R/
+!/R/functions.R
